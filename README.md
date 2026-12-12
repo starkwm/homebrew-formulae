@@ -1,6 +1,6 @@
 # homebrew-formulae
 
-Homebrew tap for Stark macOS tools.
+Homebrew tap for Stark tools.
 
 ## Requirements
 
