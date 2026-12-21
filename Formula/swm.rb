@@ -2,16 +2,16 @@ class Swm < Formula
   desc 'Stark Window Manager'
   homepage 'https://github.com/starkwm/swm'
 
-  version '0.0.36'
+  version '0.0.37'
 
   url "https://github.com/starkwm/swm/archive/refs/tags/v#{version}.tar.gz"
-  sha256 '453a26098693a5088444480e95701186b665f63cfe4bbbe680bf1af3e4b29a90'
+  sha256 '16370d921866d4fb7164ce9625c4c9c79f9689ad7f2d1902753b2629aac332d9'
   license 'BSD-3-Clause'
   head 'https://github.com/starkwm/swm.git', branch: 'main'
 
   bottle do
-    root_url "https://github.com/starkwm/swm/releases/download/v0.0.36"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "4a8bc8bdbe6621eb71bfa65776d3d5294917e4e2567a71b978daf561a49aac4b"
+    root_url "https://github.com/starkwm/swm/releases/download/v0.0.37"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8e8003ba7cb39ea002bc43e120f5c27a2d8b76c8736609e215a1ad6ad61d2922"
   end
 
   depends_on xcode: :build
